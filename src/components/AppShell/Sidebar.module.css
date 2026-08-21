@@ -1,0 +1,51 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--bg-container);
+  border-right: 1px solid var(--border-color, #1f2a3d);
+}
+
+.logo {
+  padding: var(--space-md, 16px);
+  font-size: var(--font-size-sm, 13px);
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: var(--color-primary, #00d4ff);
+  border-bottom: 1px solid var(--border-color, #1f2a3d);
+}
+
+.menu {
+  list-style: none;
+  padding: var(--space-sm, 8px) 0;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm, 8px);
+  padding: var(--space-sm, 8px) var(--space-md, 16px);
+  color: var(--color-text-secondary, #8896ab);
+  text-decoration: none;
+  font-size: var(--font-size-sm, 13px);
+  transition: all 0.15s ease;
+  border-left: 2px solid transparent;
+}
+
+.link:hover {
+  background: var(--bg-elevated, #1a2332);
+  color: var(--color-text, #e8eef7);
+}
+
+.linkActive {
+  background: var(--bg-elevated, #1a2332);
+  color: var(--color-primary, #00d4ff);
+  border-left-color: var(--color-primary, #00d4ff);
+}
+
+.icon {
+  font-size: var(--font-size-lg, 16px);
+}

@@ -1,0 +1,61 @@
+.page {
+  width: 100%;
+  height: 100%;
+}
+
+.kpiRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md, 16px);
+  height: 100%;
+  align-items: center;
+  padding: 0 var(--space-md, 16px);
+}
+
+.kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kpiLabel {
+  font-size: var(--font-size-sm, 13px);
+  color: var(--color-text-secondary, #8896ab);
+}
+
+.kpiValue {
+  font-size: var(--font-size-3xl, 36px);
+  font-weight: 600;
+  color: var(--color-primary, #00d4ff);
+}
+
+.kpiTrend {
+  font-size: var(--font-size-xs, 11px);
+  color: var(--color-success, #00ff88);
+}
+
+.panel {
+  height: 100%;
+  padding: var(--space-md, 16px);
+}
+
+.tallPanel {
+  height: 100%;
+  padding: var(--space-md, 16px);
+}
+
+.title {
+  margin: 0 0 var(--space-md, 16px);
+  font-size: var(--font-size-base, 14px);
+  font-weight: 500;
+  color: var(--color-text, #e8eef7);
+}
+
+.placeholder {
+  color: var(--color-text-secondary, #8896ab);
+  font-size: var(--font-size-sm, 13px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80%;
+}

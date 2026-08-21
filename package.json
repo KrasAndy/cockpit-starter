@@ -1,0 +1,44 @@
+{
+  "name": "cockpit-starter",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Cockpit UI/UX starter — 暗色驾驶舱风格 + 完整 AppShell + 7 个 PageTemplate。包装 EncapsulationFormat 决策的 skill 模板,面向公开开源社区",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "lint": "eslint . --ext ts,tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@krasandy/cockpit-ui": "file:../krasandy-cockpit-ui",
+    "@krasandy/react-cockpit-map": "file:../../../../react-cockpit-map",
+    "antd": "^5.20.0",
+    "leaflet": "^1.9.4",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-router-dom": "^6.26.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "^8.3.0",
+    "@storybook/react": "^8.3.0",
+    "@storybook/react-vite": "^8.3.0",
+    "@types/leaflet": "^1.9.12",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "chromatic": "^11.0.0",
+    "eslint": "^9.10.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.11",
+    "storybook": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
