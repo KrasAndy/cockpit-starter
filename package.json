@@ -40,5 +40,16 @@
   },
   "engines": {
     "node": ">=16"
-  }
+  },
+  "files": [
+    "src",
+    "public",
+    "index.html",
+    "vite.config.ts",
+    "tsconfig.json",
+    "tsconfig.node.json",
+    ".eslintrc.cjs",
+    "README.md"
+  ],
+  "license": "MIT"
 }
