@@ -11,10 +11,12 @@ export default defineConfig({
   },
   server: {
     port: 5173,
-    host: '0.0.0.0',
+    // 0.0.0.0 暴露局域网 - 仅本地 dev 用 'localhost' 即可
+    host: 'localhost',
   },
   build: {
     outDir: 'dist',
-    sourcemap: true,
+    // 生产构建不暴露源码
+    sourcemap: false,
   },
 });
